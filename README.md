@@ -1,8 +1,10 @@
 # @plasius/game-challenges
 
 Pure bounded choice-rule compilation and immutable round-challenge scoring.
-Source is under implementation in Task1; no usable registry release exists.
-Do not consume candidate archives or registration markers.
+Source and delivery are tracked in Task1. Consume only a registry release whose
+owning main/production CD, provenance and installed-consumer checks are verified.
+Candidate archives, unavailable staging entries and registration markers are
+never production dependencies. See [the registration/release boundary](docs/adrs/0002-temporary-registration-cd-only-releases.md).
 
 ## Contract
 

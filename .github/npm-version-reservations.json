@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "packageName": "@plasius/game-challenges",
+  "repository": "Plasius-LTD/game-challenges",
+  "reservations": [
+    {
+      "version": "0.0.0",
+      "reason": "npm-staged-registration",
+      "stageId": "2e3eff0d-19d4-4c73-843e-f5cff7804975",
+      "sourceCommit": "e0a780a7cf69984da6c1a50fb24f13111a8c9aea",
+      "workflowRunId": 51768075978,
+      "workflowRunAttempt": 1,
+      "artifactId": 17840739756,
+      "sha256": "26c61a34c13ba90dd228e7f00fccb1e1163e1912fa7117aa49e3e879936af6e5"
+    }
+  ]
+}
