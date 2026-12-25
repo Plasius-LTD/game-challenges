@@ -2,6 +2,8 @@
 
 ## [Unreleased]
 
+## [0.1.0] - 2026-12-25
+
 - Add an optional host-neutral round director for timed reveal, capture-aware
   answer admission, explicit readiness/help and cancellable exactly-once result
   orchestration, without changing scoring or implementing audio/providers.
@@ -18,5 +20,6 @@
 - Qualify an independent non-game choice consumer, strict ESM/CJS types and
   unchanged host scoring paths before registry adoption.
 
-[Unreleased]: https://github.com/Plasius-LTD/game-challenges/compare/v0.0.1...HEAD
+[Unreleased]: https://github.com/Plasius-LTD/game-challenges/compare/v0.1.0...HEAD
 [0.0.1]: https://github.com/Plasius-LTD/game-challenges/releases/tag/v0.0.1
+[0.1.0]: https://github.com/Plasius-LTD/game-challenges/releases/tag/v0.1.0
