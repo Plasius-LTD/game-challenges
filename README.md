@@ -1,17 +1,19 @@
 # @plasius/game-challenges
 
 Pure bounded choice-rule compilation and immutable round-challenge scoring.
-Source and delivery are tracked in Task1. Consume only a registry release whose
+Scoring and director delivery are tracked in Tasks1 and6. Consume only a registry release whose
 owning main/production CD, provenance and installed-consumer checks are verified.
 Candidate archives, unavailable staging entries and registration markers are
 never production dependencies. See [the registration/release boundary](docs/adrs/0002-temporary-registration-cd-only-releases.md).
 
-Verified release: `@plasius/game-challenges@0.0.1`, published by owning main
-`cd.yml` / `production` run51826570948. Registry bytes match its sealed artifact;
-registry signatures and source/workflow provenance, six independent installed
-consumer cases, strict ESM/CJS types and zero-vulnerability audits pass. The
-temporary registration stage was rejected and the staging list verified empty.
-The provider registration marker is not a usable release.
+Verified release: `@plasius/game-challenges@0.1.0`, published by owning main
+`cd.yml` / `production` run51861492216 at691a97322b379e15ee4b323fe8d18f836c060106.
+Registry bytes match its sealed artifact; signatures and source/workflow
+provenance, ten independent archive and registry consumer cases, strict ESM/CJS
+types and zero-vulnerability audits pass. Existing scoring remains compatible.
+The initial0.0.1 registration stage was rejected and its list verified empty;
+this additive update required no new stage or owner authentication. The provider
+registration marker remains distinct from usable releases.
 
 ## Contract
 
@@ -47,7 +49,7 @@ responsibilities. Do not treat a supplied match as authenticated authority.
 `waitForChallenge` and their types. This separate entry has no runtime dependency
 on scoring or a platform; pass a real compiled `RoundChallenge` as its first
 argument, explicit policy, authored text and trusted host ports. The root scoring
-entry remains unchanged. The optional source is Task6, not yet a verified release.
+entry remains unchanged. The optional runtime is included in verified0.1.0 (Task6).
 
 Policy supplies `answerMs`, `captureMs`, `revealMs`, `pollMs`, `stallMs`, `operationMs` as
 positive safe integer milliseconds up to300000 (`revealMs` may be zero).
