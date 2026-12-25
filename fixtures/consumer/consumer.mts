@@ -1,0 +1,10 @@
+import {createRoundChallenge,createRockPaperScissorsChallenge,type RoundMatch,type RockPaperScissorsChoice} from '@plasius/game-challenges';
+import cjs = require('@plasius/game-challenges');
+const rows=[{choice:'amber',beats:['azure']},{choice:'azure',beats:['violet']},{choice:'violet',beats:['amber']}] as const;
+const exercise=createRoundChallenge(rows,{roundLimit:2,voidLimit:2});
+const result:RoundMatch<'amber'|'azure'|'violet'>=exercise.resolve(exercise.create('exercise'),'amber','azure');
+const standard=createRockPaperScissorsChallenge({roundLimit:5,voidLimit:3});
+const hand:RockPaperScissorsChoice='rock';
+const match:RoundMatch<RockPaperScissorsChoice>=standard.resolve(standard.create('opponent'),hand,'paper');
+const common:typeof match=cjs.createRockPaperScissorsChallenge({roundLimit:5,voidLimit:3}).forfeit(match);
+void result;void common;
