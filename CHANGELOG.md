@@ -2,6 +2,9 @@
 
 ## [Unreleased]
 
+- Record verified0.0.1 main/production OIDC publication, exact registry/provenance
+  and independent consumer checks, and deletion of the temporary registration stage.
+
 ## [0.0.1] - 2026-12-25
 
 - Reserve only the owner-admitted verified registration stage; all usable
