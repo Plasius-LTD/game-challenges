@@ -1,6 +1,6 @@
 {
   "name": "@plasius/game-challenges",
-  "version": "0.0.1",
+  "version": "0.1.0",
   "description": "Bounded choice-rule compilation and immutable round-challenge scoring.",
   "type": "module",
   "sideEffects": false,
