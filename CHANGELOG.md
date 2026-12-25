@@ -2,6 +2,10 @@
 
 ## [Unreleased]
 
+- Add an optional host-neutral round director for timed reveal, capture-aware
+  answer admission, explicit readiness/help and cancellable exactly-once result
+  orchestration, without changing scoring or implementing audio/providers.
+
 - Record verified0.0.1 main/production OIDC publication, exact registry/provenance
   and independent consumer checks, and deletion of the temporary registration stage.
 

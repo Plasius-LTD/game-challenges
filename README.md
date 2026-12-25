@@ -41,6 +41,43 @@ arbitrary Proxy traps or modified builtins. Host authorization, persistence,
 rewards, random choice commitment, timing, speech/capture and UI remain separate
 responsibilities. Do not treat a supplied match as authenticated authority.
 
+## Optional round director
+
+`@plasius/game-challenges/director` exports `createChallengeDirector`,
+`waitForChallenge` and their types. This separate entry has no runtime dependency
+on scoring or a platform; pass a real compiled `RoundChallenge` as its first
+argument, explicit policy, authored text and trusted host ports. The root scoring
+entry remains unchanged. The optional source is Task6, not yet a verified release.
+
+Policy supplies `answerMs`, `captureMs`, `revealMs`, `pollMs`, `stallMs`, `operationMs` as
+positive safe integer milliseconds up to300000 (`revealMs` may be zero).
+`captureMs` bounds the whole capture wait and must cover the answer interval;
+`pollMs` cannot exceed `stallMs`. Capture timeout cancels without scoring.
+Explanation has at most32 lines; authored strings/input have at most4096
+characters. Configuration containers are trusted host inputs, not a sandbox for
+executable getters or callbacks. Invalid values produce fixed `DirectorInputError`.
+Clock ports must be finite, nonnegative and monotonic within each run. Optional
+`timeout` injects the operation deadline timer separately from cue/poll `wait`;
+its default is the abortable real timer helper. Importing the entry starts no timer.
+
+Capture owns timely onset/utterance completion through `push/ready/finish`.
+The director chooses before preparation, starts capture after completed countdown,
+accepts the first typed answer before the answer interval, waits for timely speech
+to finish, and reveals only after delayed choice playback completes. Analysis
+has its own operation timeout, never the answer interval. An operation timeout,
+stalled capture, invalid actor or voice/analysis failure cancels without scoring.
+Preparation, playback, analysis and delay promises are abort-raced; host ports
+must still release their own resources when signalled. Ready/help waits are
+intentionally user-paced and cancellable. No automatic retry is performed.
+
+`start`, `cancel`, `active`, `snapshot`, `audio`, `answer`, `requestHelp`, `ready`
+provide one active run. Help preserves scored history and replays unscored work.
+A synchronous commit is invoked once before final speech; host persistence owns
+authorization/atomicity. Interrupted final speech preserves a completed result.
+No raw capture appears in snapshots, no logs/storage/network are added, and all
+prose/default balance remains with the caller. See [design](docs/design/round-director.md)
+and [ADR0003](docs/adrs/0003-optional-round-director.md).
+
 ## Delivery and development
 
 Schema baseline5e538ff9c6779797f49d8e7c2d6211707ab93399 supplies governance/legal
