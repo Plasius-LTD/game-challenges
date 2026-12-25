@@ -23,7 +23,12 @@
       "import": "./dist/index.js",
       "require": "./dist/index.cjs"
     },
-    "./package.json": "./package.json"
+    "./package.json": "./package.json",
+    "./director": {
+      "types": "./dist/director.d.ts",
+      "import": "./dist/director.js",
+      "require": "./dist/director.cjs"
+    }
   },
   "scripts": {
     "build": "tsup",
