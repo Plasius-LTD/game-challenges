@@ -2,6 +2,9 @@
 
 ## [Unreleased]
 
+- Record verified0.1.0 main/production CD, exact registry/source provenance and
+  independent optional-director consumers with unchanged scoring compatibility.
+
 ## [0.1.0] - 2026-12-25
 
 - Add an optional host-neutral round director for timed reveal, capture-aware
