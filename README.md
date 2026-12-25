@@ -6,6 +6,13 @@ owning main/production CD, provenance and installed-consumer checks are verified
 Candidate archives, unavailable staging entries and registration markers are
 never production dependencies. See [the registration/release boundary](docs/adrs/0002-temporary-registration-cd-only-releases.md).
 
+Verified release: `@plasius/game-challenges@0.0.1`, published by owning main
+`cd.yml` / `production` run51826570948. Registry bytes match its sealed artifact;
+registry signatures and source/workflow provenance, six independent installed
+consumer cases, strict ESM/CJS types and zero-vulnerability audits pass. The
+temporary registration stage was rejected and the staging list verified empty.
+The provider registration marker is not a usable release.
+
 ## Contract
 
 `createRoundChallenge(rules, policy)` compiles1–16 distinct opaque choices and a
