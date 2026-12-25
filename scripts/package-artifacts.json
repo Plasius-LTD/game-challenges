@@ -1,0 +1,28 @@
+{
+  "files": [
+    "dist",
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE",
+    "THIRD_PARTY_NOTICES.md",
+    "legal/CLA.md",
+    "legal/CORPORATE_CLA.md",
+    "legal/INDIVIDUAL_CLA.md"
+  ],
+  "paths": [
+    "CHANGELOG.md",
+    "LICENSE",
+    "README.md",
+    "THIRD_PARTY_NOTICES.md",
+    "dist/index.cjs",
+    "dist/index.cjs.map",
+    "dist/index.d.cts",
+    "dist/index.d.ts",
+    "dist/index.js",
+    "dist/index.js.map",
+    "legal/CLA.md",
+    "legal/CORPORATE_CLA.md",
+    "legal/INDIVIDUAL_CLA.md",
+    "package.json"
+  ]
+}

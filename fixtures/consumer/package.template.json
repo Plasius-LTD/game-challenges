@@ -1,0 +1,8 @@
+{
+  "name": "independent-color-challenge-consumer",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "dependencies": {"@plasius/game-challenges":"file:./adapter.tgz"},
+  "devDependencies": {"@types/node":"26.6.6"}
+}
